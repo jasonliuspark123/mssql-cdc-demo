@@ -1,0 +1,10 @@
+    zn "DEMO"
+    do $SYSTEM.OBJ.LoadDir("/home/irisowner/src/Demo","ck")
+    do ##class(Demo.Setup).StartConsumer()
+    zn "%SYS"
+    do INT^JRNSTOP
+    kill ^%SYS("JOURNAL")
+    kill ^SYS("NODE")
+    do ##class(SYS.Container).QuiesceForBundling()
+    do ##class(Security.Users).UnExpireUserPasswords("*")
+    halt

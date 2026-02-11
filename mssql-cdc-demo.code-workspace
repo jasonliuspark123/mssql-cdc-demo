@@ -1,0 +1,39 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"objectscript.conn": {
+            "server": "localmanu",
+            "ns": "DEMO",
+            "active": true
+        },
+	"intersystems.servers": {
+		 "localmanu": {
+            "webServer": {
+                "scheme": "http",
+                "host": "localhost",
+                "port": 19092
+            },
+            "description": "LocalManu",
+            "username": "superuser"
+        }
+	},
+	 "objectscript.export": {  
+        "folder": "iris/src",
+        "addCategory": false,
+        "map": {},
+        "atelier": true,
+        "generated": false,
+        "filter": "",
+        "exactFilter": "",
+        "category": "*",
+        "noStorage": true,
+        "dontExportIfNoChanges": false,
+        "maxConcurrentConnections": 0,
+        "mapped": true,
+    }
+	}
+}

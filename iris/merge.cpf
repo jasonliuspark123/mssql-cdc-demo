@@ -1,0 +1,13 @@
+[Startup]
+SystemMode=TEST
+
+[config]
+globals=0,0,8192,0,0,0
+routines=0
+jrnbufs=1024
+
+[Actions]
+CreateResource:Name=%DB_HCC,Description="DEMO database"
+CreateDatabase:Name=DEMO,Directory=/usr/irissys/mgr/DEMO
+CreateNamespace:Name=DEMO,Globals=DEMO,Interop=1
+Execute:Namespace="%SYS",ClassName="Security.Users",MethodName="UnExpireUserPasswords",Arg1="*"
